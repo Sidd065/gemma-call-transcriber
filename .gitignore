@@ -1,0 +1,19 @@
+# Real secrets. .env.example documents the shape; the values never ship.
+.env
+.tunnel_token
+
+# Production data: call recording URLs and durations. Not needed to deploy,
+# and not something to keep in a repo.
+SampleLoad.csv
+*.tsv
+
+# Runtime output
+logs/
+bench/results/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# A separate project that happens to be checked out here
+AICallingManager/
